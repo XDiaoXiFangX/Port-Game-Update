@@ -1,9 +1,9 @@
 {
-  "versionCode": 59,
-  "versionName": "3.9",
-  "apkUrl": "https://github.com/XDiaoXiFangX/Port-Game-Update/releases/download/telon-pulang-v3.9/Telon_Pulang_3.9_Sign.apk",
-  "sha256": "a4135072d3ed533bbb1f1371216f86c663e7dc55318bc39000664a3d3856e9e3",
+  "versionCode": 63,
+  "versionName": "4.1",
+  "apkUrl": "https://github.com/XDiaoXiFangX/Port-Game-Update/releases/download/telon-pulang-v4.1/Telon_Pulang_4.1_Sign.apk",
+  "sha256": "d314fc4abeaf21c82e007bf0eb86e74391333b1c02b823b5128307993ddcec92",
   "sizeBytes": 185084,
-  "changelog": "Fitur check update aplikasi di dalam aplikasi: ada versi baru muncul dialog berisi versi, nama file, ukuran, dan catatan perubahan; unduh dengan bar persen lalu langsung Install Sekarang menimpa versi lama tanpa uninstall.",
+  "changelog": "Perbaikan kebocoran data penyimpanan.",
   "mandatory": false
 }
