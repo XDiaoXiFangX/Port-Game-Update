@@ -1,9 +1,9 @@
 {
-  "versionCode": 72,
-  "versionName": "4.8",
-  "apkUrl": "https://github.com/XDiaoXiFangX/Port-Game-Update/releases/download/bang-jago-ghost-catcher-v4.8/Bang_Jago_Ghost_Catcher_4.8_Sign.apk",
-  "sha256": "c4406ae583011262a2fc6368590a5bf3bd867e9637de88d965af5601979bc311",
-  "sizeBytes": 262908,
-  "changelog": "Perbaikan kestabilan data dan cache saat loading, intro, dan main Mode Offline.",
+  "versionCode": 74,
+  "versionName": "4.9",
+  "apkUrl": "https://github.com/XDiaoXiFangX/Port-Game-Update/releases/download/bang-jago-ghost-catcher-v4.9/Bang_Jago_Ghost_Catcher_4.9_Sign.apk",
+  "sha256": "d3dd7b31ad1e9ae356882b297ece6826149a0b0e80567853836fddf2b8a984ac",
+  "sizeBytes": 271100,
+  "changelog": "Fitur check update aplikasi di dalam aplikasi: ada versi baru muncul dialog berisi versi, nama file, ukuran, dan catatan perubahan; unduh dengan bar persen lalu langsung Install Sekarang menimpa versi lama tanpa uninstall.",
   "mandatory": false
 }

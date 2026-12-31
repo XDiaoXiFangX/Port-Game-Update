@@ -1,8 +1,9 @@
 {
-  "versionCode": 57,
-  "versionName": "3.8",
-  "apkUrl": "https://github.com/XDiaoXiFangX/Port-Game-Update/releases/download/telon-pulang-v3.8/Telon_Pulang_3.8_Sign.apk",
-  "sha256": "a66cd0ee112812a26ecfda173ce719207c594cbc962739bab2831834b2d2bdc5",
-  "changelog": "Peringatan Ada Update Cache saat internet menyala di tengah main Mode Offline; bisa update sekarang atau tetap main offline.",
+  "versionCode": 59,
+  "versionName": "3.9",
+  "apkUrl": "https://github.com/XDiaoXiFangX/Port-Game-Update/releases/download/telon-pulang-v3.9/Telon_Pulang_3.9_Sign.apk",
+  "sha256": "a4135072d3ed533bbb1f1371216f86c663e7dc55318bc39000664a3d3856e9e3",
+  "sizeBytes": 185084,
+  "changelog": "Fitur check update aplikasi di dalam aplikasi: ada versi baru muncul dialog berisi versi, nama file, ukuran, dan catatan perubahan; unduh dengan bar persen lalu langsung Install Sekarang menimpa versi lama tanpa uninstall.",
   "mandatory": false
 }
