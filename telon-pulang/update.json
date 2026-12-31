@@ -1,0 +1,8 @@
+{
+  "versionCode": 5,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/.../releases/download/javaden-v1.2/Javaden_1.2_Sign.apk",
+  "sha256": "...",
+  "changelog": "Perbaikan ...",
+  "mandatory": false
+}
