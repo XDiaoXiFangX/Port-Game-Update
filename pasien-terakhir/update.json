@@ -1,0 +1,9 @@
+{
+  "versionCode": 76,
+  "versionName": "5.6",
+  "apkUrl": "https://github.com/XDiaoXiFangX/Port-Game-Update/releases/download/pasien-terakhir-v5.6/Pasien_Terakhir_5.6_Sign.apk",
+  "sha256": "75776564c33affe345136742e4f3be6c9d07fc04523b47b3ef4be1a7d2a1e81f",
+  "sizeBytes": 295676,
+  "changelog": "~ Perbaikan Offline & Online\n~ Penambahan cek update\n~ Menghemat data game (khusus external)\n~ Perbaikan ukuran data yang bocor pada offline dan online",
+  "mandatory": false
+}
