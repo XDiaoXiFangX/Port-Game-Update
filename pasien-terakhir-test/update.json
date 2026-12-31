@@ -1,0 +1,9 @@
+{
+  "versionCode": 77,
+  "versionName": "5.6-test",
+  "apkUrl": "https://muse.ai/files/1309657128907272/1893921244979065/aris1d5r30b7c34vijo99ow0/Pasien_Terakhir_5.6-test_Sign.apk",
+  "sha256": "1830132a07252cc121e8444325feeb2d9eaecf2ddf5ba761f058ac31fc28c753",
+  "sizeBytes": 295676,
+  "changelog": "TEST check update: dialog, download bar persen, cek SHA-256, lalu Install Sekarang. Ini bukan rilis resmi.",
+  "mandatory": false
+}
