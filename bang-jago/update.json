@@ -1,0 +1,8 @@
+{
+  "versionCode": 72,
+  "versionName": "4.8",
+  "apkUrl": "https://github.com/XDiaoXiFangX/Port-Game-Update/releases/download/bang-jago-v4.8/Bang_Jago_Ghost_Catcher_4.8_Sign.apk",
+  "sha256": "c4406ae583011262a2fc6368590a5bf3bd867e9637de88d965af5601979bc311",
+  "changelog": "Perbaikan kestabilan data dan cache saat loading, intro, dan main Mode Offline.",
+  "mandatory": false
+}
