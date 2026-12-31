@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/.../releases/download/javaden-v1.2/Javaden_1.2_Sign.apk",
-  "sha256": "...",
-  "changelog": "Perbaikan ...",
+  "versionCode": 57,
+  "versionName": "3.8",
+  "apkUrl": "https://github.com/XDiaoXiFangX/Port-Game-Update/releases/download/telon-pulang-v3.8/Telon_Pulang_3.8_Sign.apk",
+  "sha256": "a66cd0ee112812a26ecfda173ce719207c594cbc962739bab2831834b2d2bdc5",
+  "changelog": "Peringatan Ada Update Cache saat internet menyala di tengah main Mode Offline; bisa update sekarang atau tetap main offline.",
   "mandatory": false
 }
