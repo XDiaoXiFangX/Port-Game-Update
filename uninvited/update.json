@@ -1,0 +1,9 @@
+{
+  "versionCode": 10,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/XDiaoXiFangX/Port-Game-Update/releases/download/uninvited-v1.4/Uninvited_1.4_Sign.apk",
+  "sha256": "8a3ad747f650238604db6688892a7624617d8748572228dd59c7fd4240dbc9ec",
+  "sizeBytes": 324348,
+  "changelog": "Perbaikan kebocoran data internal sesudah Mode Online (inti disajikan dari cache, sapuan cache agresif), menu bersih tanpa tombol overlay, tombol muncul sesudah Begin.",
+  "mandatory": false
+}
