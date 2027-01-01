@@ -1,0 +1,9 @@
+{
+  "versionCode": 11,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/XDiaoXiFangX/Port-Game-Update/releases/download/port-java-native-v1.10/Port_Java_Native_1.10.apk",
+  "sha256": "0f73dc12aff570d04cb7c6dd23e0a2d60dd8cd3dd5e1d30e931a250503cce419",
+  "sizeBytes": 743052,
+  "changelog": "Perbaikan lanjutan: performance interpreter (cache lookup/LZMA/resource), deteksi layar Auto berbobot + saran manual dari clip, Mascot Capsule render dasar, M3G skinning/morphing/spline/picking segitiga, Swing/AWT desktop dasar, SDP Bluetooth lengkap, MMAPI sniff format, Form scroll/fokus, watchdog deadlock.",
+  "mandatory": false
+}
