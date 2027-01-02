@@ -1,0 +1,9 @@
+{
+  "versionCode": 34,
+  "versionName": "2.6",
+  "apkUrl": "https://github.com/XDiaoXiFangX/Port-Game-Update/releases/download/javaden-v2.6/Javaden_2.6_Sign.apk",
+  "sha256": "8edb48825b9a3ba5d82e114a10812ea40f50a915dde0eb76fff402d06ed4f18a",
+  "sizeBytes": 226042,
+  "changelog": "HUD overlay aplikasi dan Edit Kontrol dihilangkan sesudah audit per tombol: semua padanannya sudah ada di HUD sentuh bawaan game (tuas Power/Rem, Klakson, Bel, Maju/Mundur, Darurat, Kabin/Luar/Bebas, Vigilance, analog peron, jeda, audio). Kontrol murni bawaan game, tidak ada tombol overlay menutupi layar. Cache yang sudah lengkap terbawa.",
+  "mandatory": false
+}
